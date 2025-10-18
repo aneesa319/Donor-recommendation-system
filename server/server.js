@@ -37,7 +37,6 @@ async function connectServer(){
       await db();
       app.listen(PORT, () => {
         console.log(`server is started on ${PORT}`)
-        locationSaveToDb();
       })
     } catch (error) {
       console.log("Error has been generated in connecting the server:",error);

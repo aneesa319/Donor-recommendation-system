@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const currentDonorName = "Tariq Mehmood";
+const currentDonorName = "Muhammad Ashiq";
 
 const mockDonorInfo = {
   lastDonationDate: "2025-01-30",
@@ -11,11 +11,11 @@ const mockDonorInfo = {
     { date: "2025-01-30", location: "Peshawar" },
   ],
   userProfile: {
-    name: "Tariq Mehmood",
-    email: "tariq@example.com",
-    bloodGroup: "O-",
+    name: "Muhammad Ashiq",
+    email: "muhammadashiq431@example.com",
+    bloodGroup: "AB+",
     gender: "male",
-    age: 29,
+    age: 24,
     city: "Peshawar",
     phone: "03219876543",
     zipcode: "25000",

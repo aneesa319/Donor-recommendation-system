@@ -13,6 +13,7 @@ function Login() {
       email: "",
       password: ""
     })
+    const [loading, setLoading] = useState(false);
 
     const handleDataChange = (e) => {
       const {name,value} = e.target;
@@ -25,43 +26,58 @@ function Login() {
 
     const handleLoginFormSubmit = async (e) => {
       e.preventDefault();
-      console.log(userLoginData)
-      setUserLoginData({
-        email:"",
-        password:""
-      })
-      const res = await dispatch(sendLoginDataUsingRedux(userLoginData));
-      console.log("res.payload in login:",res.payload)
-      
-      const { msg, status,id } = res.payload;
-
-      if (status === 400) {
-        toast.error(msg);
-        return;
-      }
-
-      if (status === 200) {
-        toast.success(msg);
-
-        // Redirect based on user role
-        const role = localStorage.getItem("userRole");
-        const id = localStorage.getItem("userId");
-
-        console.log("Routing")
-        if (role === "admin") {
-          navigate(`/admin/${id}/dashboard/`);
-        } else if (role === "patient") {
-          navigate(`/patient/${id}/dashboard/`);
-        } else if (role === "donor") {
-          console.log("i am donor")
-          navigate(`/donor/${id}/dashboard/`);
-        } else {
-          navigate("/"); 
+      setLoading(true); 
+    
+      try {
+        const res = await dispatch(sendLoginDataUsingRedux(userLoginData));
+        console.log("res.payload in login:", res.payload);
+        setUserLoginData({ email: "", password: "" });
+    
+        const { msg, status } = res.payload;
+    
+        if (status === 400) {
+          toast.error(msg);
+          return;
         }
-        return;
+    
+        if (status === 200) {
+          toast.success(msg);
+    
+          const role = localStorage.getItem("userRole");
+          const id = localStorage.getItem("userId");
+    
+          if (role === "admin") {
+            navigate(`/admin/${id}/dashboard/`);
+          } else if (role === "patient") {
+            navigate(`/patient/${id}/dashboard/`);
+          } else if (role === "donor") {
+            console.log("i am donor");
+            navigate(`/donor/${id}/dashboard/`);
+          } else {
+            navigate("/");
+          }
+        }
+      } catch (err) {
+        toast.error("Something went wrong!");
+        console.error("Login error:", err);
+      } finally {
+        setLoading(false); 
       }
-}
-
+    };
+    
+    if (loading) {
+      return (
+        <div className="flex items-center justify-center h-[80vh] bg-gray-100">
+          <div className="flex flex-col items-center">
+            <div className="animate-spin rounded-full h-16 w-16 border-t-4 border-blue-500 border-solid mb-4"></div>
+            <h1 className="text-xl font-semibold text-blue-700 animate-pulse">
+              Loading, please wait...
+            </h1>
+          </div>
+        </div>
+      );
+    }
+    
     
 
     return (

@@ -1,5 +1,5 @@
 ﻿Area_Name,Postal_code
-SherGarh,23100
+Shergarh,23100
 Maloot,10031
 Dab Sandoha,10041
 Malki,10021
@@ -826,6 +826,7 @@ Martoong,19101
 Charbagh,19120
 Gulibagh,19121
 Kokarai,19131
+Karachi,74000
 Damorat,19101
 Ahengro Dheri,19131
 Chagum,19101
@@ -1204,7 +1205,7 @@ Kotlian,22161
 Samli Dheri,22181
 Boi,22180
 Chamyali,22160
-Sialkot,22161
+Sialkot,51310
 Sarhan,22181
 Rankot,22181
 Khokhriala,22161
@@ -1993,7 +1994,7 @@ Peshawar Secretariat,25000
 Budhni,25001
 Nauthia Jadeed,25000
 Qissa Khawani (Npo),25000
-Peshawar G.P.O.,25000
+Peshawar,25000
 Shah Qabool Aulia N.P.O.,25000
 Peshawar City (N.P.O.),25000
 Shaheen Muslim Town,25000
@@ -2318,7 +2319,9 @@ Hafiz Khel,28331
 Kotka Muhammad Surrana,28351
 Bangi Khan Mughal,28331
 Sarai Gambila,28370
+Faisalabad,38000
 Mir Madni Multani,28351
+Multan,60000
 Baz Killa,28351
 Taja Zai,28360
 Abbasa,28411
@@ -2567,7 +2570,7 @@ Chak 57 58 Ml,30001
 Chak 43 T.D.A,30001
 Khan Sar,30001
 Chak 186 T.D.A.,30001
-Islamabad,30001
+Islamabad,44000
 Chak 183 T.D.A.,30001
 Kenari,30001
 Bakkar Bazar,30001
@@ -3117,7 +3120,7 @@ Allah Yar Toota,35051
 Chak 501/Jb,35051
 Sadiq Nihang,35051
 Dab Kalan,35051
-Basti Hyderabad,35051
+Hyderabad,71000
 Basti Qasim Abad,35051
 Kaki Kohan,35051
 Garh Maha Raja,35080
@@ -6166,6 +6169,7 @@ Dargaikude Zai,84801
 Asgara,84801
 Basti Amir Muhammad,84801
 Killi Lahore,84801
+Lahore,54000
 Pathan Kot,84801
 Shah Karez,84801
 Hosri,84801
@@ -6249,7 +6253,7 @@ Killi Maghat,87001
 Hajian Shakar Zai,86701
 Barshore,86800
 Killi Kabir Tajak,87000
-Quetta G.P.O.,87300
+Quetta,87300
 Kuchlak,87000
 Ghousabad,87301
 Baleli,87100

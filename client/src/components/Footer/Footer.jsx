@@ -101,27 +101,18 @@ function Footer() {
         <h3 className="text-lg font-semibold text-red-600">Founders</h3>
         <div className="text-sm space-y-4 text-right">
           <div>
-            <p className="font-semibold">Muhammad Ibraheem</p>
-            <a
-              href="mailto:muhammadibraheem8567@gmail.com"
-              className="text-red-600 hover:underline break-all"
-            >
-              muhammadibraheem8567@gmail.com
-            </a>
-          </div>
-          <div>
             <p className="font-semibold">Muhammad Ashiq</p>
             <a
-              href="mailto:muhammadashiq456@gmail.com"
+              href="mailto:muhammadashiq431@gmail.com"
               className="text-red-600 hover:underline break-all"
             >
-              muhammadashiq456@gmail.com
+              muhammadashiq431@gmail.com
             </a>
           </div>
           <div>
             <p className="font-semibold">Aneesa Inayat</p>
             <a
-              href="mailto:muhammadashiq456@gmail.com"
+              href="mailto:muhammadashiq431@gmail.com"
               className="text-red-600 hover:underline break-all"
             >
               aneesainayat22@gmail.com

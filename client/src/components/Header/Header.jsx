@@ -137,7 +137,7 @@ function Header() {
         {
         !token && (
           <NavLink
-            to="/register"
+            to="/registration"
             className={({ isActive }) =>
               `block px-3 py-1 rounded transition ${
                 isActive

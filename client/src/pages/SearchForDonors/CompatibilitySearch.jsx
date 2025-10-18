@@ -126,7 +126,14 @@ function CompatibilitySearch() {
 
         {/* Donor Cards */}
         {loading ? (
-          <p className="text-center">Loading donors...</p>
+          <div className="flex items-center justify-center h-[80vh] bg-gray-100">
+          <div className="flex flex-col items-center">
+            <div className="animate-spin rounded-full h-16 w-16 border-t-4 border-blue-500 border-solid mb-4"></div>
+            <h1 className="text-xl font-semibold text-blue-700 animate-pulse">
+              Loading, please wait...
+            </h1>
+          </div>
+        </div>
         ) : donors.length === 0 ? (
           <p className="text-center text-gray-200">No donors found. Try different filters.</p>
         ) : (
